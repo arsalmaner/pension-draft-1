@@ -1,0 +1,6 @@
+{
+  "name": "Pension Lindenhof",
+  "description": "Pension & Monteurzimmer in Sindelfingen – saubere und komfortable Zimmer für Monteure, Geschäftsreisende und Firmen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

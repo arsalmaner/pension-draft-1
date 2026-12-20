@@ -1,0 +1,849 @@
+<!DOCTYPE html><html lang="de" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pension Lindenhof — Pension &amp; Monteurzimmer</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6a43279d14399706===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-white': '#FAFAF8',
+        'pure-white': '#FFFFFF',
+        'forest-green': '#23483C',
+        'on-forest-green': '#FFFFFF',
+        'forest-green-hover': '#10372B',
+        'sage-green': '#A8B9A5',
+        'on-sage-green': '#111F12',
+        'sage-tint': '#EDF2EC',
+        'on-sage-tint': '#252B28',
+        'warm-beige': '#F2EFE9',
+        'on-warm-beige': '#252B28',
+        'charcoal': '#252B28',
+        'muted-text': '#5A605C',
+        'border-subtle': '#DEE4DF',
+        'border-warm': '#E3DFD6',
+        'light-primary': '#23483C',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#A8B9A5',
+        'light-on-secondary': '#111F12',
+        'light-surface': '#FAFAF8',
+        'light-surface-card': '#FFFFFF',
+        'light-surface-beige': '#F2EFE9',
+        'light-surface-sage': '#EDF2EC',
+        'light-on-surface': '#252B28',
+        'light-on-surface-muted': '#5A605C',
+        'light-outline': '#DEE4DF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-md': '64px',
+        'section-lg': '88px',
+        'page-margin': '24px',
+        'page-margin-mobile': '20px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Sans"', 'sans-serif'],
+        'headline': ['"Instrument Sans"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-warm-white text-charcoal font-body antialiased min-h-screen flex flex-col">
+
+  <!-- 1. HEADER & NAVIGATION -->
+  <header class="sticky top-0 z-40 bg-pure-white border-b border-border-subtle">
+    <div class="max-w-[1240px] mx-auto px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+      <!-- Brand -->
+      <a href="#startseite" class="flex items-center gap-gutter-sm text-forest-green focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest-green rounded-sm">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <path d="M4 13L14 5L24 13" stroke="#23483C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+          <path d="M7 11.5V23H21V11.5" stroke="#23483C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+          <path d="M12 23V16.5H16V23" stroke="#23483C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+        <span data-design-text-token="title-lg" class="font-title text-title-lg text-charcoal tracking-tight">Pension Lindenhof</span>
+      </a>
+
+      <!-- Navigation -->
+      <nav aria-label="Hauptnavigation" class="flex items-center gap-gutter-xl">
+        <a href="#startseite" class="font-label text-label-md text-charcoal hover:text-forest-green transition-colors duration-state-change"><span data-design-text-token="label-md">Startseite</span></a>
+        <a href="#zimmer" class="font-label text-label-md text-muted-text hover:text-forest-green transition-colors duration-state-change"><span data-design-text-token="label-md">Zimmer</span></a>
+        <a href="#ausstattung" class="font-label text-label-md text-muted-text hover:text-forest-green transition-colors duration-state-change"><span data-design-text-token="label-md">Ausstattung</span></a>
+        <a href="#galerie" class="font-label text-label-md text-muted-text hover:text-forest-green transition-colors duration-state-change"><span data-design-text-token="label-md">Galerie</span></a>
+        <a href="#lage" class="font-label text-label-md text-muted-text hover:text-forest-green transition-colors duration-state-change"><span data-design-text-token="label-md">Lage</span></a>
+        <a href="#kontakt" class="font-label text-label-md text-muted-text hover:text-forest-green transition-colors duration-state-change"><span data-design-text-token="label-md">Kontakt</span></a>
+      </nav>
+
+      <!-- Header CTA -->
+      <a href="#kontakt" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-md bg-forest-green text-on-forest-green hover:bg-forest-green-hover transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest-green focus-visible:ring-offset-2">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Jetzt anfragen</span>
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-1">
+
+    <!-- 2. HERO SECTION -->
+    <section id="startseite" class="bg-warm-white py-section-md lg:py-section-lg">
+      <div class="max-w-[1240px] mx-auto px-page-margin grid grid-cols-12 items-center gap-gutter-xl">
+        <!-- Left ~45% (5 cols) -->
+        <div class="col-span-5 flex flex-col items-start gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-forest-green tracking-widest">PENSION &amp; MONTEURZIMMER</span>
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg text-charcoal text-balance">
+              Einfach ankommen.<br>Wohlfühlen. Ausruhen.
+            </h1>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-muted-text text-pretty max-w-prose">
+              Saubere und komfortable Zimmer für Monteure, Geschäftsreisende und Firmen – für kurze und längere Aufenthalte.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-md">
+            <a href="#kontakt" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md bg-forest-green text-on-forest-green hover:bg-forest-green-hover transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest-green focus-visible:ring-offset-2">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Jetzt anfragen</span>
+            </a>
+            <a href="#zimmer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md bg-pure-white text-forest-green border border-border-subtle hover:bg-sage-tint transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest-green focus-visible:ring-offset-2">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Zimmer entdecken</span>
+            </a>
+          </div>
+
+          <!-- Practical Benefits Row -->
+          <div class="pt-gutter-md border-t border-border-subtle w-full flex flex-wrap items-center gap-gutter-lg">
+            <div class="flex items-center gap-gutter-xs text-muted-text">
+              <span class="material-symbols-outlined text-forest-green text-title-md" aria-hidden="true">wifi</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-charcoal">Kostenloses WLAN</span>
+            </div>
+            <div class="flex items-center gap-gutter-xs text-muted-text">
+              <span class="material-symbols-outlined text-forest-green text-title-md" aria-hidden="true">local_parking</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-charcoal">Parkplätze am Haus</span>
+            </div>
+            <div class="flex items-center gap-gutter-xs text-muted-text">
+              <span class="material-symbols-outlined text-forest-green text-title-md" aria-hidden="true">calendar_month</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-charcoal">Langzeitaufenthalte</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right ~55% (7 cols) -->
+        <div class="col-span-7">
+          <div class="rounded-lg overflow-hidden border border-border-subtle bg-warm-beige aspect-[4/3]">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBYpOl3E_Q4tg2PVyuGkRalP22Vf_rtV9FGO6wnMf4euuju0jxih2ATaEarTwbNmudcJbQda7I6TPMqGP3-j33dkft97XX6qAfRqy2c-E-VxWiPGq3Jc0BjpAUCLrLp4miOubzlcCnLaPjP7v8A8YIc1BhWt8ZkLvu9gwFiKynB6oSQVjog2SB6n1208KnrsnszS514rRJEMACNrNYlp96FvNFPMcjMxa-8JsAw3roL6sdojIsb_IXF" alt="Helles, sauberes Gästezimmer in der Pension Lindenhof mit Holzmöbeln und weißer Bettwäsche" class="w-full h-full object-cover" data-stitch-original-src="d43123f9bc0fbb6d===../../images/hero_guest_room.jpg">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. INTRODUCTION — ÜBER UNS -->
+    <section id="ueber-uns" class="bg-pure-white py-section-lg border-y border-border-subtle">
+      <div class="max-w-[1240px] mx-auto px-page-margin grid grid-cols-12 items-center gap-gutter-xl">
+        <div class="col-span-6">
+          <div class="rounded-lg overflow-hidden border border-border-subtle bg-warm-beige aspect-[4/3]">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDXCF6ovz67OdZbk1uZiEz2LBFM9LNkO0T9c8EHRnAK76gQqEhO3bp0fVzO84gsihI9KLLwlOkctTBWifwlwefcwGy-OWyZiDfNuSOH4Xjj0hF7IZbTKZ_JAvAdJbIYyAD-CglfcAygkPFlYHwyiWtSCao5uiWIA9l-QNcSIrxcMT_4PqX18mBzusvOlOnUaKMOmAT7ZNjy-tSkidoBsVmixvn05IgJ6SkN9bfJI4e3kujdFTxZ6TDr3kYc" alt="Außenansicht der Pension Lindenhof mit gepflegter Fassade und ruhigem Eingangsbereich" class="w-full h-full object-cover" data-stitch-original-src="13de6d9983486583===../../images/exterior_building.jpg">
+          </div>
+        </div>
+
+        <div class="col-span-6 pl-gutter-xl flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-forest-green tracking-widest">ÜBER UNS</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-charcoal text-balance">Ihre Unterkunft auf Zeit</h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-muted-text text-pretty max-w-prose">
+              Ob für wenige Nächte oder mehrere Wochen – unsere Pension bietet Ihnen eine unkomplizierte und gemütliche Unterkunft mit allem, was Sie für einen angenehmen Aufenthalt benötigen.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 gap-gutter-md pt-gutter-sm">
+            <div class="flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-forest-green text-headline-md shrink-0" aria-hidden="true">home_work</span>
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-charcoal">Persönlich geführtes Haus mit 9 Zimmern</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-muted-text">Überschaubar, gepflegt und mit direktem Ansprechpartner vor Ort – ohne anonymen Großbetrieb.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-forest-green text-headline-md shrink-0" aria-hidden="true">nights_stay</span>
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-charcoal">Ruhige Atmosphäre nach Feierabend</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-muted-text">Erholsamer Schlaf in ruhiger Lage, ideal für Handwerker, Techniker und Geschäftsreisende.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-forest-green text-headline-md shrink-0" aria-hidden="true">event_repeat</span>
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-charcoal">Flexible Aufenthaltsdauer für Teams</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-muted-text">Kurze Projekt-Einsätze oder mehrwöchige Baustellen – wir richten uns nach Ihrem Zeitplan.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ROOMS — UNSERE ZIMMER -->
+    <section id="zimmer" class="bg-warm-white py-section-lg">
+      <div class="max-w-[1240px] mx-auto px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm max-w-2xl">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-forest-green tracking-widest">UNSERE ZIMMER</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-charcoal text-balance">Praktisch eingerichtet, täglich gepflegt</h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-muted-text text-pretty">
+            Alle Zimmer verfügen über bequeme Betten mit frischer Bettwäsche, schnelles WLAN und ruhige Arbeits- sowie Sitzmöglichkeiten.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Room 1: Einzelzimmer -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-pure-white rounded-lg border border-border-subtle overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] w-full bg-warm-beige overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAwtdafRegZ4FpmWhLrIBgSeAGG9bWwJIOlBoM6_1PVZtzjTNBcC1rQyrlYCEirur69nJWhPEI1bGMpILQALDIWE2EE6sih4gMhH5OY_yv5UdlrQfp0co8pHVgxBOKgu6pcRMPpXcI7uiPB0fY-Wh61ZSdb36Jo_1jeyAxOy-cylWRMgHB6W1A67AhxylqTNQlMvnO0OxbZ51RN5E8VR1rTEFW6lwIhcimRph_Xr5VqcCMa88I" alt="Einzelzimmer in der Pension Lindenhof" class="w-full h-full object-cover" data-stitch-original-src="f0298c93409061e0===../../images/room_single.jpg">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1 justify-between">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-charcoal">Einzelzimmer</h3>
+                  <span class="inline-flex items-center gap-gutter-xs text-muted-text">
+                    <span class="material-symbols-outlined text-body-lg" aria-hidden="true">person</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm">1 Gast</span>
+                  </span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-muted-text text-pretty">
+                  Ruhiges Zimmer mit komfortablem Einzelbett, Schreibtisch, Stuhl und viel Tageslicht – ideal für Alleinreisende.
+                </p>
+              </div>
+              <div class="flex flex-col gap-gutter-md pt-gutter-sm border-t border-border-subtle">
+                <div class="flex items-center gap-gutter-md text-muted-text">
+                  <span class="inline-flex items-center gap-gutter-xs">
+                    <span class="material-symbols-outlined text-forest-green text-body-lg" aria-hidden="true">wifi</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm">WLAN</span>
+                  </span>
+                  <span class="inline-flex items-center gap-gutter-xs">
+                    <span class="material-symbols-outlined text-forest-green text-body-lg" aria-hidden="true">tv</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm">TV</span>
+                  </span>
+                  <span class="inline-flex items-center gap-gutter-xs">
+                    <span class="material-symbols-outlined text-forest-green text-body-lg" aria-hidden="true">desk</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm">Schreibtisch</span>
+                  </span>
+                </div>
+                <a href="#kontakt" class="inline-flex items-center gap-gutter-xs text-forest-green hover:text-forest-green-hover font-label text-label-lg transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Zimmer anfragen</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Room 2: Doppelzimmer -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-pure-white rounded-lg border border-border-subtle overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] w-full bg-warm-beige overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAEJC5qpTePDn9wH0dLH564_seKf5_Udy_ERkFBGDmKQosiMJMwnSyoIF7H7yGS1zNlJpWMaZ9NjGEyu-eRTKatCSdrcxknxnltt7m06pbtjfoz4paxSeEHDRx7n9WiQhOr-gkYyHVW3VlCE91KTp6tTTEWZEJJ_rAgCFs4sfW2iyO4m3GCSXZF7GnKQSVcX4x7izsC9ieyt8mokZU8d1P1R3Ok-iYOe8oOHAgdgTw5kXau" alt="Doppelzimmer mit zwei getrennten Einzelbetten" class="w-full h-full object-cover" data-stitch-original-src="119894ee4d738efc===../../images/room_twin.jpg">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1 justify-between">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-charcoal">Doppelzimmer</h3>
+                  <span class="inline-flex items-center gap-gutter-xs text-muted-text">
+                    <span class="material-symbols-outlined text-body-lg" aria-hidden="true">group</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm">2 Gäste</span>
+                  </span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-muted-text text-pretty">
+                  Helles Zimmer mit zwei getrennten Einzelbetten, Kleiderschrank und kleinem Sitzbereich für zwei Kollegen.
+                </p>
+              </div>
+              <div class="flex flex-col gap-gutter-md pt-gutter-sm border-t border-border-subtle">
+                <div class="flex items-center gap-gutter-md text-muted-text">
+                  <span class="inline-flex items-center gap-gutter-xs">
+                    <span class="material-symbols-outlined text-forest-green text-body-lg" aria-hidden="true">wifi</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm">WLAN</span>
+                  </span>
+                  <span class="inline-flex items-center gap-gutter-xs">
+                    <span class="material-symbols-outlined text-forest-green text-body-lg" aria-hidden="true">tv</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm">TV</span>
+                  </span>
+                  <span class="inline-flex items-center gap-gutter-xs">
+                    <span class="material-symbols-outlined text-forest-green text-body-lg" aria-hidden="true">single_bed</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm">Getrennte Betten</span>
+                  </span>
+                </div>
+                <a href="#kontakt" class="inline-flex items-center gap-gutter-xs text-forest-green hover:text-forest-green-hover font-label text-label-lg transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Zimmer anfragen</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Room 3: Mehrbettzimmer -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-pure-white rounded-lg border border-border-subtle overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] w-full bg-warm-beige overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDtHyA9t_Y9WuIHqwUyWEh7vajxv-lrvWm-rLMDn_o7cThK0KS6gAqvqGoRMM0yOySxsD7yprmD8VnbbfkYKGMxQKFENNwq057s-cz3XuHK4OPd_JtYhYPnSxRuT7knzTTQIXYfZW_Zk4Faomz7H6qxRWaPhujYhC0TCUd6MO9Hf4Zw5jj_D0vUa9WGv7wl2k7MCHJsrHnR5HjUAeYl4erI47p9vHGkuzoDTE3infNbcxyp_g" alt="Geräumiges Mehrbettzimmer für Montageteams" class="w-full h-full object-cover" data-stitch-original-src="30d2e8bf8d835f4f===../../images/room_multi.jpg">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1 justify-between">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-charcoal">Mehrbettzimmer</h3>
+                  <span class="inline-flex items-center gap-gutter-xs text-muted-text">
+                    <span class="material-symbols-outlined text-body-lg" aria-hidden="true">groups</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm">3 Gäste</span>
+                  </span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-muted-text text-pretty">
+                  Großzügiges Zimmer mit separaten Einzelbetten, eigenen Schränken und Esstisch – optimal für Montageteams.
+                </p>
+              </div>
+              <div class="flex flex-col gap-gutter-md pt-gutter-sm border-t border-border-subtle">
+                <div class="flex items-center gap-gutter-md text-muted-text">
+                  <span class="inline-flex items-center gap-gutter-xs">
+                    <span class="material-symbols-outlined text-forest-green text-body-lg" aria-hidden="true">wifi</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm">WLAN</span>
+                  </span>
+                  <span class="inline-flex items-center gap-gutter-xs">
+                    <span class="material-symbols-outlined text-forest-green text-body-lg" aria-hidden="true">tv</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm">TV</span>
+                  </span>
+                  <span class="inline-flex items-center gap-gutter-xs">
+                    <span class="material-symbols-outlined text-forest-green text-body-lg" aria-hidden="true">chair</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm">Sitzbereich</span>
+                  </span>
+                </div>
+                <a href="#kontakt" class="inline-flex items-center gap-gutter-xs text-forest-green hover:text-forest-green-hover font-label text-label-lg transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Zimmer anfragen</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p data-design-text-token="body-md" class="font-body text-body-md text-muted-text text-center pt-gutter-sm">
+          Individuelle Angebote für Firmen und längere Aufenthalte auf Anfrage.
+        </p>
+      </div>
+    </section>
+
+    <!-- 5. AMENITIES — ALLES, WAS SIE BRAUCHEN -->
+    <section id="ausstattung" class="bg-warm-beige py-section-lg border-y border-border-warm">
+      <div class="max-w-[1240px] mx-auto px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm max-w-2xl">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-forest-green tracking-widest">AUSSTATTUNG</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-charcoal text-balance">Alles, was Sie brauchen</h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-muted-text text-pretty">
+            Durchdachte Ausstattung für einen unkomplizierten Arbeitsalltag und erholsame Abende.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-4 gap-x-gutter-xl gap-y-gutter-xl pt-gutter-sm">
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="material-symbols-outlined text-forest-green text-headline-md" aria-hidden="true">wifi</span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-charcoal">Kostenloses WLAN</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-muted-text">Stabile Internetverbindung im gesamten Haus für Arbeit und Freizeit.</p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="material-symbols-outlined text-forest-green text-headline-md" aria-hidden="true">local_parking</span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-charcoal">Kostenlose Parkplätze</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-muted-text">Stellplätze direkt am Haus – auch für Transporter und Sprinter.</p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="material-symbols-outlined text-forest-green text-headline-md" aria-hidden="true">countertops</span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-charcoal">Gemeinschaftsküche</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-muted-text">Voll ausgestattet mit Herd, Kühlschrank, Mikrowelle und Kaffeemaschine.</p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="material-symbols-outlined text-forest-green text-headline-md" aria-hidden="true">local_laundry_service</span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-charcoal">Waschmaschine</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-muted-text">Waschmöglichkeit im Haus für Arbeitskleidung bei längeren Einsätzen.</p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="material-symbols-outlined text-forest-green text-headline-md" aria-hidden="true">tv</span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-charcoal">TV im Zimmer</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-muted-text">Flachbildfernseher in jedem Zimmer für entspannte Abende.</p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="material-symbols-outlined text-forest-green text-headline-md" aria-hidden="true">bed</span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-charcoal">Frische Bettwäsche</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-muted-text">Saubere Bettwäsche und Handtücher inklusive, regelmäßiger Wechsel.</p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="material-symbols-outlined text-forest-green text-headline-md" aria-hidden="true">shower</span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-charcoal">Dusche &amp; WC</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-muted-text">Moderne, täglich gereinigte Bäder mit bodengleicher Dusche.</p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="material-symbols-outlined text-forest-green text-headline-md" aria-hidden="true">event_available</span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-charcoal">Langzeitvermietung</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-muted-text">Unkomplizierte Konditionen für Wochen- und Monatsaufenthalte.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. PHOTO GALLERY — EINBLICKE IN UNSERE PENSION -->
+    <section id="galerie" class="bg-pure-white py-section-lg border-b border-border-subtle">
+      <div class="max-w-[1240px] mx-auto px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex items-end justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm max-w-xl">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-forest-green tracking-widest">GALERIE</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-charcoal text-balance">Einblicke in unsere Pension</h2>
+          </div>
+          <button type="button" onclick="openLightbox(0)" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-md bg-pure-white text-forest-green border border-border-subtle hover:bg-sage-tint transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest-green">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Alle Bilder ansehen</span>
+          </button>
+        </div>
+
+        <!-- Editorial Asymmetric Grid (7 images) -->
+        <div class="grid grid-cols-12 gap-gutter-md">
+          <!-- Large feature: exterior -->
+          <button type="button" onclick="openLightbox(0)" class="col-span-6 row-span-2 rounded-lg overflow-hidden border border-border-subtle bg-warm-beige group relative focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest-green aspect-[4/3]">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDXCF6ovz67OdZbk1uZiEz2LBFM9LNkO0T9c8EHRnAK76gQqEhO3bp0fVzO84gsihI9KLLwlOkctTBWifwlwefcwGy-OWyZiDfNuSOH4Xjj0hF7IZbTKZ_JAvAdJbIYyAD-CglfcAygkPFlYHwyiWtSCao5uiWIA9l-QNcSIrxcMT_4PqX18mBzusvOlOnUaKMOmAT7ZNjy-tSkidoBsVmixvn05IgJ6SkN9bfJI4e3kujdFTxZ6TDr3kYc" alt="Außenansicht der Pension Lindenhof" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" data-stitch-original-src="13de6d9983486583===../../images/exterior_building.jpg">
+          </button>
+
+          <!-- Top right 2 images -->
+          <button type="button" onclick="openLightbox(1)" class="col-span-3 rounded-lg overflow-hidden border border-border-subtle bg-warm-beige group relative focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest-green aspect-[4/3]">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAwtdafRegZ4FpmWhLrIBgSeAGG9bWwJIOlBoM6_1PVZtzjTNBcC1rQyrlYCEirur69nJWhPEI1bGMpILQALDIWE2EE6sih4gMhH5OY_yv5UdlrQfp0co8pHVgxBOKgu6pcRMPpXcI7uiPB0fY-Wh61ZSdb36Jo_1jeyAxOy-cylWRMgHB6W1A67AhxylqTNQlMvnO0OxbZ51RN5E8VR1rTEFW6lwIhcimRph_Xr5VqcCMa88I" alt="Einzelzimmer mit Arbeitsplatz" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" data-stitch-original-src="f0298c93409061e0===../../images/room_single.jpg">
+          </button>
+          <button type="button" onclick="openLightbox(2)" class="col-span-3 rounded-lg overflow-hidden border border-border-subtle bg-warm-beige group relative focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest-green aspect-[4/3]">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAEJC5qpTePDn9wH0dLH564_seKf5_Udy_ERkFBGDmKQosiMJMwnSyoIF7H7yGS1zNlJpWMaZ9NjGEyu-eRTKatCSdrcxknxnltt7m06pbtjfoz4paxSeEHDRx7n9WiQhOr-gkYyHVW3VlCE91KTp6tTTEWZEJJ_rAgCFs4sfW2iyO4m3GCSXZF7GnKQSVcX4x7izsC9ieyt8mokZU8d1P1R3Ok-iYOe8oOHAgdgTw5kXau" alt="Doppelzimmer mit getrennten Betten" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" data-stitch-original-src="119894ee4d738efc===../../images/room_twin.jpg">
+          </button>
+
+          <!-- Middle right 2 images -->
+          <button type="button" onclick="openLightbox(3)" class="col-span-3 rounded-lg overflow-hidden border border-border-subtle bg-warm-beige group relative focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest-green aspect-[4/3]">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDbM6C7XQuaT3YyOO9XNQlY9mhiDWAT-KcV5H9M0nRUuFiPts96NlBV46bKpWTUMQ8T_DlFlTkpWSXqWQn8BDVcJKwSj-uj9unnhJcufnq0HCncgMFXlMGPEgUG5JTxzEeKR-z_sTnF8re7opwT5HmejH6ogC_H3nFcrx38Y08Cx9k-EZN-BW12D77C_RzRRtaMe_T23cB5BW1O7h-nxdX3dFGH2OaLB5SZ2Pc3qcd9ZT897No9Laxc" alt="Saubere Gemeinschaftsküche" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" data-stitch-original-src="a4ac2cb8858a6be1===../../images/shared_kitchen.jpg">
+          </button>
+          <button type="button" onclick="openLightbox(4)" class="col-span-3 rounded-lg overflow-hidden border border-border-subtle bg-warm-beige group relative focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest-green aspect-[4/3]">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC2BXsijDFAoteh2_Nijoafo0zoTNiw4nqNwhT0VOqiKUhPZCRAG0Kmy3b7AGqjDitNkD9qNNfi6fH1nWL7hCf86Ts4BAzMWTdj7suA-UAIxGjYMMawSc-pwtvFfJ6NjtgUlmZA4y2ZAf0urs2DBwxigOXXh_izf0HZAaza1BKym0kK9RHMNI38lOJBYB2qH-GGdu4zbD0mBUd52bJzXyBIScguuUs5wy52dQF2TiIrVIPOys7b_2eH" alt="Modernes Bad mit Dusche und WC" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" data-stitch-original-src="5b1fde6848f0cb00===../../images/clean_bathroom.jpg">
+          </button>
+
+          <!-- Bottom row: 2 wider images -->
+          <button type="button" onclick="openLightbox(5)" class="col-span-6 rounded-lg overflow-hidden border border-border-subtle bg-warm-beige group relative focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest-green aspect-[16/9]">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB7ugCXmkg5sQZL_z1X8g5a36EhWsRZiHKr97nxuxZY9-hdnbZ3PwOjplD5xXDqOaAY7Tnb7pxU_-XoI-kWElsRpvcGEerw4EIlJl6v_BMT8eWFCZ82Fyicri_Dk1xyHUr6_R-v2Pp421t89eKbHEoaH3ON6WUugNB1uRkUG0nP2rR7KpJMey9fqAqBFbRpAyaURyuE4Jyh8Yl6Vvta11TJye3r7Y_mq7zw58ivKS-k6Z-vHZE" alt="Heller Aufenthalts- und Essbereich" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" data-stitch-original-src="0f24781648b10cd9===../../images/dining_area.jpg">
+          </button>
+          <button type="button" onclick="openLightbox(6)" class="col-span-6 rounded-lg overflow-hidden border border-border-subtle bg-warm-beige group relative focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest-green aspect-[16/9]">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBbpC7LKxR9X8mAWcO1H2J0H9YnzGewdbqWXxp0lKHX0mhbYdBu__OT1N6uYAna8Na17Z4zYOnIgbd_7tUX45a6cQV2DVP4Q7oO9ukd-T3P-1esIvk64neBCRL6wGhvKlRrjInVthemmkSfmriFzkfLhZTSmZc23lJGpDqAng11vTdP_5aMXdL4QwzX8-JsQNHxh_KiaQuhjuOGAcRskNDEanJQdrS3HQ24yahWGDTzSkp3iQAY" alt="Parkplätze direkt am Haus" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" data-stitch-original-src="8c89cb799f221d1d===../../images/parking_area.jpg">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. EXTERNAL BOOKING PLATFORMS -->
+    <section id="plattformen" class="bg-warm-white py-section-lg">
+      <div class="max-w-[1240px] mx-auto px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm text-center max-w-xl mx-auto">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-charcoal text-balance">Sie finden uns auch auf</h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-muted-text text-pretty">
+            Entdecken Sie unsere Unterkunft auf Ihrer bevorzugten Plattform oder kontaktieren Sie uns direkt.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Booking.com -->
+          <a href="https://www.booking.com" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-pure-white rounded-lg border border-border-subtle p-gutter-lg flex items-center justify-between gap-gutter-md hover:border-sage-green transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest-green">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center gap-gutter-sm">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                  <rect width="28" height="28" rx="6" fill="#003580"></rect>
+                  <path d="M9 8H14.5C16.7 8 18 9.2 18 11C18 12.2 17.3 13.1 16.2 13.5C17.6 13.9 18.5 15 18.5 16.5C18.5 18.6 17 20 14.5 20H9V8ZM11.5 12.7H14C15 12.7 15.6 12.2 15.6 11.4C15.6 10.6 15 10.1 14 10.1H11.5V12.7ZM11.5 17.9H14.3C15.4 17.9 16 17.3 16 16.3C16 15.3 15.4 14.7 14.3 14.7H11.5V17.9Z" fill="#FFFFFF"></path>
+                  <circle cx="20.5" cy="18.5" r="1.5" fill="#006CE4"></circle>
+                </svg>
+                <span data-design-text-token="title-lg" class="font-title text-title-lg text-charcoal">Booking.com</span>
+              </div>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-muted-text">Eintrag auf Booking.com ansehen</span>
+            </div>
+            <span class="material-symbols-outlined text-muted-text" aria-hidden="true">north_east</span>
+          </a>
+
+          <!-- Airbnb -->
+          <a href="https://www.airbnb.de" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-pure-white rounded-lg border border-border-subtle p-gutter-lg flex items-center justify-between gap-gutter-md hover:border-sage-green transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest-green">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center gap-gutter-sm">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                  <rect width="28" height="28" rx="6" fill="#FFF0F0"></rect>
+                  <path d="M14 6.5C12.7 6.5 11.7 7.6 10.9 9.2L8.1 15.2C7.4 16.7 7.1 17.8 7.5 19C8 20.4 9.3 21.3 10.8 21.3C12 21.3 13 20.7 14 19.6C15 20.7 16 21.3 17.2 21.3C18.7 21.3 20 20.4 20.5 19C20.9 17.8 20.6 16.7 19.9 15.2L17.1 9.2C16.3 7.6 15.3 6.5 14 6.5ZM14 17.6C13.2 16.6 12.7 15.6 12.7 14.7C12.7 13.8 13.3 13.2 14 13.2C14.7 13.2 15.3 13.8 15.3 14.7C15.3 15.6 14.8 16.6 14 17.6Z" stroke="#FF5A5F" stroke-width="1.8" stroke-linejoin="round"></path>
+                </svg>
+                <span data-design-text-token="title-lg" class="font-title text-title-lg text-charcoal">Airbnb</span>
+              </div>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-muted-text">Inserat auf Airbnb öffnen</span>
+            </div>
+            <span class="material-symbols-outlined text-muted-text" aria-hidden="true">north_east</span>
+          </a>
+
+          <!-- Kleinanzeigen -->
+          <a href="https://www.kleinanzeigen.de" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-pure-white rounded-lg border border-border-subtle p-gutter-lg flex items-center justify-between gap-gutter-md hover:border-sage-green transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest-green">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center gap-gutter-sm">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                  <rect width="28" height="28" rx="6" fill="#F1F8E4"></rect>
+                  <path d="M10 8V20M10 14L17 8M12.5 12L18 20" stroke="#659A10" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+                <span data-design-text-token="title-lg" class="font-title text-title-lg text-charcoal">Kleinanzeigen</span>
+              </div>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-muted-text">Monteurzimmer-Anzeige ansehen</span>
+            </div>
+            <span class="material-symbols-outlined text-muted-text" aria-hidden="true">north_east</span>
+          </a>
+        </div>
+
+        <div class="text-center">
+          <a href="#kontakt" class="inline-flex items-center gap-gutter-xs text-forest-green hover:text-forest-green-hover font-label text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Lieber direkt anfragen? Kontaktieren Sie uns</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. LOCATION — LAGE & ANFAHRT -->
+    <section id="lage" class="bg-pure-white py-section-lg border-t border-border-subtle">
+      <div class="max-w-[1240px] mx-auto px-page-margin grid grid-cols-12 items-center gap-gutter-xl">
+        <!-- Map Placeholder -->
+        <div class="col-span-6">
+          <div class="rounded-lg overflow-hidden border border-border-subtle bg-warm-beige aspect-[4/3] relative flex flex-col justify-between p-gutter-lg">
+            <!-- Stylized clean map vector background -->
+            <svg viewBox="0 0 600 450" class="absolute inset-0 w-full h-full" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <rect width="600" height="450" fill="#EFECE6"></rect>
+              <path d="M0 110 L600 170" stroke="#FFFFFF" stroke-width="14"></path>
+              <path d="M0 290 L600 240" stroke="#FFFFFF" stroke-width="10"></path>
+              <path d="M180 0 L230 450" stroke="#FFFFFF" stroke-width="12"></path>
+              <path d="M430 0 L390 450" stroke="#FFFFFF" stroke-width="18"></path>
+              <path d="M430 0 L390 450" stroke="#DDE4DF" stroke-width="2" stroke-dasharray="6 6"></path>
+              <rect x="60" y="150" width="90" height="70" rx="8" fill="#E4ECE2"></rect>
+              <rect x="460" y="60" width="110" height="90" rx="8" fill="#E4ECE2"></rect>
+              <circle cx="290" cy="215" r="24" fill="#23483C" fill-opacity="0.14"></circle>
+              <circle cx="290" cy="215" r="10" fill="#23483C"></circle>
+              <circle cx="290" cy="215" r="4" fill="#FFFFFF"></circle>
+            </svg>
+
+            <div class="relative z-10 inline-flex items-center gap-gutter-xs bg-pure-white border border-border-subtle rounded-md px-gutter-md py-gutter-xs self-start">
+              <span class="material-symbols-outlined text-forest-green text-title-md" aria-hidden="true">location_on</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-charcoal">Lindenstraße 18, 71065 Sindelfingen</span>
+            </div>
+
+            <div class="relative z-10 flex items-center justify-between bg-pure-white border border-border-subtle rounded-md px-gutter-md py-gutter-sm">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-muted-text">Autobahn A81 (Ausfahrt Sindelfingen-Ost) · 4 Min.</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-forest-green">Kartenansicht</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Location Info -->
+        <div class="col-span-6 pl-gutter-lg flex flex-col items-start gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-forest-green tracking-widest">LAGE &amp; ANFAHRT</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-charcoal text-balance">Gut gelegen. Einfach erreichbar.</h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-muted-text">
+              Lindenstraße 18, 71065 Sindelfingen
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 gap-gutter-md w-full">
+            <div class="flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-forest-green text-title-lg shrink-0" aria-hidden="true">directions_car</span>
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-charcoal">Autobahnanbindung</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-muted-text">Nur 4 Minuten bis zur A81 und 10 Minuten zum Autobahnkreuz Stuttgart (A8).</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-forest-green text-title-lg shrink-0" aria-hidden="true">shopping_basket</span>
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-charcoal">Einkaufsmöglichkeiten &amp; Gastronomie</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-muted-text">Supermarkt, Bäckerei und mehrere Restaurants in 5 Gehminuten erreichbar.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-forest-green text-title-lg shrink-0" aria-hidden="true">train</span>
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-charcoal">Öffentlicher Nahverkehr</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-muted-text">Bushaltestelle direkt um die Ecke, S-Bahn-Station Goldberg in 8 Minuten zu Fuß.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-forest-green text-title-lg shrink-0" aria-hidden="true">local_parking</span>
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-charcoal">Parken am Haus</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-muted-text text-pretty">Kostenlose, beleuchtete Stellplätze für PKW und Montagefahrzeuge direkt im Hof.</p>
+              </div>
+            </div>
+          </div>
+
+          <a href="https://maps.google.com/?q=Lindenstrasse+18+71065+Sindelfingen" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md bg-forest-green text-on-forest-green hover:bg-forest-green-hover transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest-green focus-visible:ring-offset-2">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">directions</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Route planen</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. CONTACT — DIREKT ANFRAGEN -->
+    <section id="kontakt" class="bg-sage-tint py-section-lg border-t border-border-subtle">
+      <div class="max-w-[1240px] mx-auto px-page-margin grid grid-cols-12 items-center gap-gutter-xl">
+        <div class="col-span-6 flex flex-col gap-gutter-md">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-forest-green tracking-widest">DIREKT ANFRAGEN</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-charcoal text-balance">Wir freuen uns auf Ihre Anfrage</h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-muted-text text-pretty max-w-prose">
+            Sie suchen eine Unterkunft für sich oder Ihr Team? Kontaktieren Sie uns für ein individuelles Angebot.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+            <a href="tel:+497031984210" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md bg-forest-green text-on-forest-green hover:bg-forest-green-hover transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest-green">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Jetzt anrufen</span>
+            </a>
+            <a href="https://wa.me/491728451920" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md bg-pure-white text-forest-green border border-border-subtle hover:bg-warm-white transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest-green">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">WhatsApp schreiben</span>
+            </a>
+            <a href="mailto:anfrage@pension-lindenhof.de" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md bg-pure-white text-forest-green border border-border-subtle hover:bg-warm-white transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest-green">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">mail</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">E-Mail senden</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Direct Contact Details Card -->
+        <div class="col-span-6">
+          <div class="bg-pure-white rounded-lg border border-border-subtle p-gutter-xl grid grid-cols-2 gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center gap-gutter-xs text-forest-green">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">Telefon</span>
+              </div>
+              <a href="tel:+497031984210" data-design-text-token="title-md" class="font-title text-title-md text-charcoal hover:text-forest-green transition-colors">+49 (0) 7031 984210</a>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-muted-text">Mo – So, 07:00 – 21:00 Uhr</span>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center gap-gutter-xs text-forest-green">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">WhatsApp</span>
+              </div>
+              <a href="https://wa.me/491728451920" target="_blank" rel="noopener noreferrer" data-design-text-token="title-md" class="font-title text-title-md text-charcoal hover:text-forest-green transition-colors">+49 172 8451920</a>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-muted-text">Schnelle Antwort für Teams</span>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center gap-gutter-xs text-forest-green">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">mail</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">E-Mail</span>
+              </div>
+              <a href="mailto:anfrage@pension-lindenhof.de" data-design-text-token="label-lg" class="font-label text-label-lg text-charcoal hover:text-forest-green transition-colors">anfrage@pension-lindenhof.de</a>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-muted-text">Für Firmenanfragen &amp; Angebote</span>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center gap-gutter-xs text-forest-green">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">Adresse</span>
+              </div>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-charcoal">Lindenstraße 18</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-muted-text">71065 Sindelfingen</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 10. FOOTER -->
+  <footer class="bg-forest-green text-on-forest-green py-section-md">
+    <div class="max-w-[1240px] mx-auto px-page-margin flex flex-col gap-gutter-xl">
+      <div class="grid grid-cols-12 gap-gutter-xl">
+        <!-- Brand & Short Description -->
+        <div class="col-span-4 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <svg width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+              <path d="M4 13L14 5L24 13" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M7 11.5V23H21V11.5" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M12 23V16.5H16V23" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-forest-green">Pension Lindenhof</span>
+          </div>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-sage-green max-w-xs text-pretty">
+            Saubere, ruhige und gut angebundene Pension &amp; Monteurzimmer für Handwerker, Techniker, Geschäftsreisende und Firmen.
+          </p>
+        </div>
+
+        <!-- Navigation -->
+        <div class="col-span-2 flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="label-md" class="font-label text-label-md text-on-forest-green">Navigation</h3>
+          <ul class="flex flex-col gap-gutter-xs">
+            <li><a href="#startseite" data-design-text-token="body-sm" class="font-body text-body-sm text-sage-green hover:text-on-forest-green transition-colors">Startseite</a></li>
+            <li><a href="#zimmer" data-design-text-token="body-sm" class="font-body text-body-sm text-sage-green hover:text-on-forest-green transition-colors">Zimmer</a></li>
+            <li><a href="#ausstattung" data-design-text-token="body-sm" class="font-body text-body-sm text-sage-green hover:text-on-forest-green transition-colors">Ausstattung</a></li>
+            <li><a href="#galerie" data-design-text-token="body-sm" class="font-body text-body-sm text-sage-green hover:text-on-forest-green transition-colors">Galerie</a></li>
+            <li><a href="#lage" data-design-text-token="body-sm" class="font-body text-body-sm text-sage-green hover:text-on-forest-green transition-colors">Lage</a></li>
+            <li><a href="#kontakt" data-design-text-token="body-sm" class="font-body text-body-sm text-sage-green hover:text-on-forest-green transition-colors">Kontakt</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Details -->
+        <div class="col-span-3 flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="label-md" class="font-label text-label-md text-on-forest-green">Kontakt</h3>
+          <ul class="flex flex-col gap-gutter-xs">
+            <li data-design-text-token="body-sm" class="font-body text-body-sm text-sage-green">Lindenstraße 18, 71065 Sindelfingen</li>
+            <li><a href="tel:+497031984210" data-design-text-token="body-sm" class="font-body text-body-sm text-sage-green hover:text-on-forest-green transition-colors">Tel: +49 (0) 7031 984210</a></li>
+            <li><a href="https://wa.me/491728451920" data-design-text-token="body-sm" class="font-body text-body-sm text-sage-green hover:text-on-forest-green transition-colors">WhatsApp: +49 172 8451920</a></li>
+            <li><a href="mailto:anfrage@pension-lindenhof.de" data-design-text-token="body-sm" class="font-body text-body-sm text-sage-green hover:text-on-forest-green transition-colors">anfrage@pension-lindenhof.de</a></li>
+          </ul>
+        </div>
+
+        <!-- External Platforms & Legal -->
+        <div class="col-span-3 flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="label-md" class="font-label text-label-md text-on-forest-green">Plattformen &amp; Rechtliches</h3>
+          <ul class="flex flex-col gap-gutter-xs">
+            <li><a href="https://www.booking.com" target="_blank" rel="noopener noreferrer" data-design-text-token="body-sm" class="font-body text-body-sm text-sage-green hover:text-on-forest-green transition-colors">Booking.com</a></li>
+            <li><a href="https://www.airbnb.de" target="_blank" rel="noopener noreferrer" data-design-text-token="body-sm" class="font-body text-body-sm text-sage-green hover:text-on-forest-green transition-colors">Airbnb</a></li>
+            <li><a href="https://www.kleinanzeigen.de" target="_blank" rel="noopener noreferrer" data-design-text-token="body-sm" class="font-body text-body-sm text-sage-green hover:text-on-forest-green transition-colors">Kleinanzeigen</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-gutter-lg border-t border-sage-green/20 flex items-center justify-between gap-gutter-md">
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-sage-green">© 2026 Pension Lindenhof. Alle Rechte vorbehalten.</span>
+        <div class="flex items-center gap-gutter-lg">
+          <a href="#impressum" data-design-text-token="body-sm" class="font-body text-body-sm text-sage-green hover:text-on-forest-green transition-colors">Impressum</a>
+          <a href="#datenschutz" data-design-text-token="body-sm" class="font-body text-body-sm text-sage-green hover:text-on-forest-green transition-colors">Datenschutz</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL -->
+  <div id="gallery-lightbox" hidden class="fixed inset-0 z-50 bg-charcoal/90 flex items-center justify-center p-gutter-xl" role="dialog" aria-modal="true" aria-label="Bildergalerie">
+    <button type="button" onclick="closeLightbox()" aria-label="Galerie schließen" class="absolute top-6 right-6 w-11 h-11 rounded-md bg-pure-white text-charcoal flex items-center justify-center hover:bg-warm-beige transition-colors">
+      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+    </button>
+
+    <button type="button" onclick="prevImage()" aria-label="Vorheriges Bild" class="w-11 h-11 rounded-md bg-pure-white text-charcoal flex items-center justify-center hover:bg-warm-beige transition-colors shrink-0 mr-gutter-md">
+      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chevron_left</span>
+    </button>
+
+    <div class="max-w-4xl w-full flex flex-col items-center gap-gutter-md">
+      <img id="lightbox-img" src="https://lh3.googleusercontent.com/aida/ALJJyrDXCF6ovz67OdZbk1uZiEz2LBFM9LNkO0T9c8EHRnAK76gQqEhO3bp0fVzO84gsihI9KLLwlOkctTBWifwlwefcwGy-OWyZiDfNuSOH4Xjj0hF7IZbTKZ_JAvAdJbIYyAD-CglfcAygkPFlYHwyiWtSCao5uiWIA9l-QNcSIrxcMT_4PqX18mBzusvOlOnUaKMOmAT7ZNjy-tSkidoBsVmixvn05IgJ6SkN9bfJI4e3kujdFTxZ6TDr3kYc" alt class="max-h-[75vh] w-auto rounded-lg object-contain" data-stitch-original-src="13de6d9983486583===../../images/exterior_building.jpg">
+      <p id="lightbox-caption" data-design-text-token="body-md" class="font-body text-body-md text-pure-white"></p>
+    </div>
+
+    <button type="button" onclick="nextImage()" aria-label="Nächstes Bild" class="w-11 h-11 rounded-md bg-pure-white text-charcoal flex items-center justify-center hover:bg-warm-beige transition-colors shrink-0 ml-gutter-md">
+      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chevron_right</span>
+    </button>
+  </div>
+
+  <script data-stitch-original-script="13de6d9983486583===../../images/exterior_building.jpg|||f0298c93409061e0===../../images/room_single.jpg|||119894ee4d738efc===../../images/room_twin.jpg|||a4ac2cb8858a6be1===../../images/shared_kitchen.jpg|||5b1fde6848f0cb00===../../images/clean_bathroom.jpg|||0f24781648b10cd9===../../images/dining_area.jpg|||8c89cb799f221d1d===../../images/parking_area.jpg">
+    const galleryItems = [
+      { src: 'https://lh3.googleusercontent.com/aida/ALJJyrDXCF6ovz67OdZbk1uZiEz2LBFM9LNkO0T9c8EHRnAK76gQqEhO3bp0fVzO84gsihI9KLLwlOkctTBWifwlwefcwGy-OWyZiDfNuSOH4Xjj0hF7IZbTKZ_JAvAdJbIYyAD-CglfcAygkPFlYHwyiWtSCao5uiWIA9l-QNcSIrxcMT_4PqX18mBzusvOlOnUaKMOmAT7ZNjy-tSkidoBsVmixvn05IgJ6SkN9bfJI4e3kujdFTxZ6TDr3kYc', caption: 'Außenansicht der Pension Lindenhof' },
+      { src: 'https://lh3.googleusercontent.com/aida/ALJJyrAwtdafRegZ4FpmWhLrIBgSeAGG9bWwJIOlBoM6_1PVZtzjTNBcC1rQyrlYCEirur69nJWhPEI1bGMpILQALDIWE2EE6sih4gMhH5OY_yv5UdlrQfp0co8pHVgxBOKgu6pcRMPpXcI7uiPB0fY-Wh61ZSdb36Jo_1jeyAxOy-cylWRMgHB6W1A67AhxylqTNQlMvnO0OxbZ51RN5E8VR1rTEFW6lwIhcimRph_Xr5VqcCMa88I', caption: 'Einzelzimmer mit Arbeitsplatz und Tageslicht' },
+      { src: 'https://lh3.googleusercontent.com/aida/ALJJyrAEJC5qpTePDn9wH0dLH564_seKf5_Udy_ERkFBGDmKQosiMJMwnSyoIF7H7yGS1zNlJpWMaZ9NjGEyu-eRTKatCSdrcxknxnltt7m06pbtjfoz4paxSeEHDRx7n9WiQhOr-gkYyHVW3VlCE91KTp6tTTEWZEJJ_rAgCFs4sfW2iyO4m3GCSXZF7GnKQSVcX4x7izsC9ieyt8mokZU8d1P1R3Ok-iYOe8oOHAgdgTw5kXau', caption: 'Doppelzimmer mit zwei getrennten Einzelbetten' },
+      { src: 'https://lh3.googleusercontent.com/aida/ALJJyrDbM6C7XQuaT3YyOO9XNQlY9mhiDWAT-KcV5H9M0nRUuFiPts96NlBV46bKpWTUMQ8T_DlFlTkpWSXqWQn8BDVcJKwSj-uj9unnhJcufnq0HCncgMFXlMGPEgUG5JTxzEeKR-z_sTnF8re7opwT5HmejH6ogC_H3nFcrx38Y08Cx9k-EZN-BW12D77C_RzRRtaMe_T23cB5BW1O7h-nxdX3dFGH2OaLB5SZ2Pc3qcd9ZT897No9Laxc', caption: 'Voll ausgestattete Gemeinschaftsküche' },
+      { src: 'https://lh3.googleusercontent.com/aida/ALJJyrC2BXsijDFAoteh2_Nijoafo0zoTNiw4nqNwhT0VOqiKUhPZCRAG0Kmy3b7AGqjDitNkD9qNNfi6fH1nWL7hCf86Ts4BAzMWTdj7suA-UAIxGjYMMawSc-pwtvFfJ6NjtgUlmZA4y2ZAf0urs2DBwxigOXXh_izf0HZAaza1BKym0kK9RHMNI38lOJBYB2qH-GGdu4zbD0mBUd52bJzXyBIScguuUs5wy52dQF2TiIrVIPOys7b_2eH', caption: 'Modernes Bad mit Dusche & WC' },
+      { src: 'https://lh3.googleusercontent.com/aida/ALJJyrB7ugCXmkg5sQZL_z1X8g5a36EhWsRZiHKr97nxuxZY9-hdnbZ3PwOjplD5xXDqOaAY7Tnb7pxU_-XoI-kWElsRpvcGEerw4EIlJl6v_BMT8eWFCZ82Fyicri_Dk1xyHUr6_R-v2Pp421t89eKbHEoaH3ON6WUugNB1uRkUG0nP2rR7KpJMey9fqAqBFbRpAyaURyuE4Jyh8Yl6Vvta11TJye3r7Y_mq7zw58ivKS-k6Z-vHZE', caption: 'Heller Aufenthalts- und Essbereich' },
+      { src: 'https://lh3.googleusercontent.com/aida/ALJJyrBbpC7LKxR9X8mAWcO1H2J0H9YnzGewdbqWXxp0lKHX0mhbYdBu__OT1N6uYAna8Na17Z4zYOnIgbd_7tUX45a6cQV2DVP4Q7oO9ukd-T3P-1esIvk64neBCRL6wGhvKlRrjInVthemmkSfmriFzkfLhZTSmZc23lJGpDqAng11vTdP_5aMXdL4QwzX8-JsQNHxh_KiaQuhjuOGAcRskNDEanJQdrS3HQ24yahWGDTzSkp3iQAY', caption: 'Kostenlose Parkplätze direkt am Haus' }
+    ];
+    let currentIndex = 0;
+
+    function openLightbox(index) {
+      currentIndex = index;
+      updateLightbox();
+      document.getElementById('gallery-lightbox').hidden = false;
+    }
+
+    function closeLightbox() {
+      document.getElementById('gallery-lightbox').hidden = true;
+    }
+
+    function prevImage() {
+      currentIndex = (currentIndex - 1 + galleryItems.length) % galleryItems.length;
+      updateLightbox();
+    }
+
+    function nextImage() {
+      currentIndex = (currentIndex + 1) % galleryItems.length;
+      updateLightbox();
+    }
+
+    function updateLightbox() {
+      const item = galleryItems[currentIndex];
+      const img = document.getElementById('lightbox-img');
+      const cap = document.getElementById('lightbox-caption');
+      img.src = item.src;
+      img.alt = item.caption;
+      cap.textContent = item.caption + ' (' + (currentIndex + 1) + ' / ' + galleryItems.length + ')';
+    }
+  </script>
+
+
+</body></html>
