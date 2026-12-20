@@ -355,7 +355,7 @@ export function InquiryModal({ isOpen, initialRoomId, onClose }: InquiryModalPro
                 <input
                   type="email"
                   required
-                  placeholder="name@firma.de"
+                  placeholder="name@example.com"
                   value={form.email}
                   onChange={(e) => {
                     setForm((prev) => ({ ...prev, email: e.target.value }));
@@ -379,7 +379,7 @@ export function InquiryModal({ isOpen, initialRoomId, onClose }: InquiryModalPro
                 <span className="font-label text-label-md text-charcoal">Telefon (optional)</span>
                 <input
                   type="tel"
-                  placeholder="+49 170 1234567"
+                  placeholder="+4911111111111"
                   value={form.phone}
                   onChange={(e) => setForm((prev) => ({ ...prev, phone: e.target.value }))}
                   className="w-full rounded-sm border border-border-subtle bg-pure-white px-3 py-2.5 font-body text-body-md text-charcoal tabular-nums focus:border-forest-green focus:outline-none focus:ring-2 focus:ring-forest-green/20"

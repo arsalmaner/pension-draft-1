@@ -46,20 +46,20 @@ export interface NavItem {
 export const CONTACT_INFO = {
   brandName: 'Pension Lindenhof',
   tagline: 'PENSION & MONTEURZIMMER',
-  street: 'Lindenstraße 18',
-  zipCity: '71065 Sindelfingen',
-  fullAddress: 'Lindenstraße 18, 71065 Sindelfingen',
-  phoneDisplay: '+49 (0) 7031 984210',
-  phoneHref: 'tel:+497031984210',
+  street: 'Musterstraße 1',
+  zipCity: '12345 Musterstadt',
+  fullAddress: 'Musterstraße 1, 12345 Musterstadt',
+  phoneDisplay: '+4911111111111',
+  phoneHref: 'tel:+4911111111111',
   phoneHours: 'Mo – So, 07:00 – 21:00 Uhr',
-  whatsappDisplay: '+49 172 8451920',
-  whatsappHref: 'https://wa.me/491728451920',
+  whatsappDisplay: '+4911111111111',
+  whatsappHref: 'https://wa.me/4911111111111',
   whatsappNote: 'Schnelle Antwort für Teams',
-  email: 'anfrage@pension-lindenhof.de',
-  emailHref: 'mailto:anfrage@pension-lindenhof.de',
+  email: 'anfrage@example.com',
+  emailHref: 'mailto:anfrage@example.com',
   emailNote: 'Für Firmenanfragen & Angebote',
-  mapsUrl: 'https://maps.google.com/?q=Lindenstrasse+18+71065+Sindelfingen',
-  highwayBadge: 'Autobahn A81 (Ausfahrt Sindelfingen-Ost) · 4 Min.',
+  mapsUrl: 'https://maps.google.com/?q=Musterstrasse+1+12345+Musterstadt',
+  highwayBadge: 'Autobahn-Ausfahrt Musterstadt · 4 Min.',
 };
 
 export const IMAGES = {
@@ -277,7 +277,7 @@ export const LOCATION_HIGHLIGHTS: LocationHighlight[] = [
     icon: 'directions_car',
     title: 'Autobahnanbindung',
     description:
-      'Nur 4 Minuten bis zur A81 und 10 Minuten zum Autobahnkreuz Stuttgart (A8).',
+      'Nur wenige Minuten bis zur nächsten Autobahnauffahrt und zum Autobahnkreuz.',
   },
   {
     icon: 'shopping_basket',
@@ -288,7 +288,7 @@ export const LOCATION_HIGHLIGHTS: LocationHighlight[] = [
     icon: 'train',
     title: 'Öffentlicher Nahverkehr',
     description:
-      'Bushaltestelle direkt um die Ecke, S-Bahn-Station Goldberg in 8 Minuten zu Fuß.',
+      'Bushaltestelle direkt um die Ecke, S-Bahn-Station in 8 Minuten zu Fuß.',
   },
   {
     icon: 'local_parking',
